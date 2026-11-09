@@ -30,11 +30,18 @@
 
 <section id="ko" lang="ko">
   <h1>큐라인 빌리어드 개인정보처리방침</h1>
-  <p class="meta">시행일: 2026년 10월 19일 · 개발사: pnk soft</p>
+  <p class="meta">시행일: 2026년 11월 9일 · 개발사: pnk soft</p>
   <p>pnk soft(이하 "개발사")는 Android 앱 <strong>큐라인 빌리어드</strong>(패키지명 <code>com.pnk.game.cueline.billiard</code>, 이하 "앱")에서 이용자의 개인정보를 어떻게 다루는지 다음과 같이 안내합니다.</p>
 
-  <h2>1. 수집하는 개인정보</h2>
-  <p>앱은 이용자의 개인정보를 <strong>수집하지 않습니다.</strong> 이름, 이메일, 전화번호, 위치, 연락처, 사진, 기기 식별자, 광고 ID를 요청하거나 수집하지 않으며, 회원가입이나 로그인도 없습니다.</p>
+  <h2>1. 수집·처리하는 정보</h2>
+  <p>혼자 연습, 2인 대전, AI 대전을 할 때는 앱이 이용자의 정보를 개발사나 제3자에게 전송하지 않습니다. 이름, 이메일, 전화번호, 연락처, 사진, 광고 ID를 요청하거나 수집하지 않으며, 회원가입도 없습니다.</p>
+  <p><strong>온라인 대결</strong>(친구 방 코드, 빠른 대전)을 사용할 때만 다음 정보가 처리됩니다.</p>
+  <ul>
+    <li>익명 플레이어 ID: 온라인 기능을 처음 쓸 때 Unity Authentication이 익명으로 자동 생성합니다. 이름이나 이메일과 연결되지 않습니다.</li>
+    <li>IP 주소: 두 기기를 서로 연결해 주는 Unity Relay·Multiplayer 서비스가 연결을 위해 처리하며, 이를 통해 대략적인 위치가 추정될 수 있습니다.</li>
+    <li>경기 정보: 샷의 방향·힘·당점, 공 위치, 점수, 차례. 상대방 기기로 전달됩니다. 이름, 대화, 사진은 주고받지 않으며 상대는 "상대"로만 표시됩니다.</li>
+  </ul>
+  <p>이 정보는 방을 만들고 찾고 연결하는 일과 경기 진행에만 사용합니다. 개발사는 이 정보를 광고에 사용하지 않고 별도로 저장하지 않습니다.</p>
 
   <h2>2. 기기에만 저장되는 정보</h2>
   <p>앱은 게임 진행을 위해 다음 정보를 <strong>이용자의 기기 안에만</strong> 저장합니다. 이 정보는 개발사나 제3자에게 전송되지 않습니다.</p>
@@ -43,33 +50,42 @@
     <li>경기 기록: 모드별 전적, 최고 연속 득점 등</li>
     <li>이어하기용 진행 중인 경기 상태</li>
   </ul>
-  <p>앱을 삭제하거나 Android 설정에서 앱 데이터를 지우면 이 정보는 모두 삭제됩니다.</p>
+  <p>온라인 대결의 결과는 경기 기록에 반영되지 않습니다. 앱을 삭제하거나 Android 설정에서 앱 데이터를 지우면 이 정보는 모두 삭제됩니다.</p>
 
   <h2>3. 인터넷 연결과 제3자 제공</h2>
-  <p>앱은 인터넷 권한을 사용하지 않는 오프라인 앱입니다. 광고, 분석 도구, 결제 기능이 없으며, 어떤 정보도 제3자에게 제공하거나 판매하지 않습니다.</p>
+  <p>앱은 온라인 대결을 사용할 때만 인터넷에 연결하며, 오프라인 모드는 인터넷 없이 동작합니다. 온라인 대결에서는 서비스 제공자인 Unity Technologies(Unity Gaming Services의 Authentication, Relay, Multiplayer)가 위 1항의 정보를 처리합니다. Unity는 서비스 운영을 위해 이 정보를 최대 30일 동안 보관할 수 있습니다(Unity 안내 기준). 자세한 내용은 <a href="https://unity.com/legal/privacy-policy">Unity 개인정보 처리방침</a>을 참고하세요.</p>
+  <p>앱에는 광고와 결제 기능이 없으며, 개발사는 이용자 정보를 판매하거나 광고 목적으로 제3자에게 제공하지 않습니다.</p>
 
   <h2>4. 앱 권한</h2>
   <ul>
     <li>진동(VIBRATE): 파울이 났을 때 진동으로 알려 주는 데 사용합니다. 기본값은 꺼짐이며 앱 설정에서 켜고 끌 수 있습니다.</li>
+    <li>인터넷(INTERNET), 네트워크 상태(ACCESS_NETWORK_STATE): 온라인 대결에서 상대 기기와 연결하는 데 사용합니다.</li>
   </ul>
 
   <h2>5. 아동의 개인정보</h2>
-  <p>앱은 누구의 개인정보도 수집하지 않으므로 만 14세 미만 아동의 개인정보도 수집하지 않습니다.</p>
+  <p>앱은 만 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다. 만 13세 미만 아동이 온라인 기능을 사용한 사실을 알게 되면 관련 정보의 삭제를 Unity에 요청합니다.</p>
 
   <h2>6. 방침의 변경</h2>
   <p>이 방침이 바뀌면 이 페이지에 변경 내용과 시행일을 게시합니다.</p>
 
   <h2>7. 문의</h2>
-  <p>개인정보 관련 문의: pnk soft · <a href="mailto:pnksoft26@gmail.com">pnksoft26@gmail.com</a></p>
+  <p>개인정보 관련 문의와 온라인 대결 중 처리된 정보의 열람·삭제 요청: pnk soft · <a href="mailto:pnksoft26@gmail.com">pnksoft26@gmail.com</a>. 요청을 확인한 뒤 Unity에 삭제를 요청하는 등 필요한 조치를 합니다.</p>
 </section>
 
 <section id="en" lang="en">
   <h1>cueline Billiards Privacy Policy</h1>
-  <p class="meta">Effective date: October 19, 2026 · Developer: pnk soft</p>
+  <p class="meta">Effective date: November 9, 2026 · Developer: pnk soft</p>
   <p>This policy explains how pnk soft ("we") handles information in the Android app <strong>cueline Billiards</strong> (package <code>com.pnk.game.cueline.billiard</code>, the "App").</p>
 
-  <h2>1. Information we collect</h2>
-  <p>The App <strong>does not collect any personal information.</strong> It does not request or collect your name, email, phone number, location, contacts, photos, device identifiers, or advertising ID, and it has no sign-up or login.</p>
+  <h2>1. Information we collect or process</h2>
+  <p>When you play Practice, 2 Players or vs. AI, the App does not send your information to us or to any third party. It does not request or collect your name, email, phone number, contacts, photos, or advertising ID, and it has no sign-up.</p>
+  <p>Only when you use <strong>Online play</strong> (friend room code or Quick Match) is the following processed:</p>
+  <ul>
+    <li>Anonymous player ID: created automatically and anonymously by Unity Authentication the first time you use online features. It is not linked to a name or email.</li>
+    <li>IP address: processed by the Unity Relay and Multiplayer services that connect two devices, so that the connection works. An approximate location may be inferred from it.</li>
+    <li>Match data: the direction, power and tip position of shots, ball positions, scores and whose turn it is. It is passed to your opponent's device. No names, chat or photos are exchanged; your opponent is shown only as "Opponent".</li>
+  </ul>
+  <p>This information is used only to create, find and connect to a room and to run the match. We do not use it for advertising and we do not store it separately.</p>
 
   <h2>2. Information stored only on your device</h2>
   <p>To run the game, the App stores the following <strong>only on your device</strong>. It is never sent to us or to any third party.</p>
@@ -78,33 +94,42 @@
     <li>Match records: results per mode, best run, and similar statistics</li>
     <li>The state of a match in progress, so you can resume it</li>
   </ul>
-  <p>Uninstalling the App or clearing its data in Android settings deletes all of this information.</p>
+  <p>Results of online matches are not added to your match records. Uninstalling the App or clearing its data in Android settings deletes all of this information.</p>
 
   <h2>3. Internet access and third parties</h2>
-  <p>The App works offline and does not use the internet permission. It contains no ads, analytics, or payments, and we do not share or sell any information to third parties.</p>
+  <p>The App connects to the internet only when you use Online play; the offline modes work without internet. For Online play, our service provider Unity Technologies (Unity Gaming Services: Authentication, Relay and Multiplayer) processes the information in section 1. According to Unity, it may keep this information for up to 30 days to operate the service. See the <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a> for details.</p>
+  <p>The App has no ads or payments, and we do not sell your information or provide it to third parties for advertising.</p>
 
   <h2>4. App permissions</h2>
   <ul>
     <li>Vibration (VIBRATE): used to signal a foul with a short vibration. It is off by default and can be turned on or off in the App's settings.</li>
+    <li>Internet (INTERNET) and network state (ACCESS_NETWORK_STATE): used to connect to your opponent's device in Online play.</li>
   </ul>
 
   <h2>5. Children's privacy</h2>
-  <p>Because the App collects no personal information from anyone, it does not collect personal information from children.</p>
+  <p>The App is not directed to children under 13 and we do not knowingly collect their personal information. If we learn that a child under 13 has used the online features, we will ask Unity to delete the related information.</p>
 
   <h2>6. Changes to this policy</h2>
   <p>If this policy changes, we will post the updated version and its effective date on this page.</p>
 
   <h2>7. Contact</h2>
-  <p>Privacy questions: pnk soft · <a href="mailto:pnksoft26@gmail.com">pnksoft26@gmail.com</a></p>
+  <p>Privacy questions, and requests to access or delete information processed during Online play: pnk soft · <a href="mailto:pnksoft26@gmail.com">pnksoft26@gmail.com</a>. After confirming your request we will take the necessary steps, including asking Unity to delete it.</p>
 </section>
 
 <section id="ja" lang="ja">
   <h1>cueline ビリヤード プライバシーポリシー</h1>
-  <p class="meta">施行日：2026年10月19日 · 開発元：pnk soft</p>
+  <p class="meta">施行日：2026年11月9日 · 開発元：pnk soft</p>
   <p>pnk soft（以下「当社」）は、Androidアプリ<strong>cueline ビリヤード</strong>（パッケージ名 <code>com.pnk.game.cueline.billiard</code>、以下「本アプリ」）における情報の取り扱いについて、以下のとおり定めます。</p>
 
-  <h2>1. 収集する情報</h2>
-  <p>本アプリは<strong>個人情報を一切収集しません。</strong>氏名、メールアドレス、電話番号、位置情報、連絡先、写真、端末識別子、広告IDを要求・収集することはなく、会員登録やログインもありません。</p>
+  <h2>1. 収集・処理する情報</h2>
+  <p>ひとり練習、2人対戦、AI対戦では、本アプリがお客様の情報を当社や第三者に送信することはありません。氏名、メールアドレス、電話番号、連絡先、写真、広告IDを要求・収集することはなく、会員登録もありません。</p>
+  <p><strong>オンライン対戦</strong>（フレンドのルームコード、クイック対戦）を使うときに限り、次の情報が処理されます。</p>
+  <ul>
+    <li>匿名のプレイヤーID：オンライン機能を初めて使うときにUnity Authenticationが匿名で自動作成します。氏名やメールアドレスとは結び付きません。</li>
+    <li>IPアドレス：2台の端末をつなぐUnity RelayおよびMultiplayerサービスが接続のために処理します。これにより大まかな位置が推定される場合があります。</li>
+    <li>対戦データ：ショットの方向・強さ・撞点、ボールの位置、得点、手番。相手の端末に送られます。氏名、チャット、写真のやり取りはなく、相手は「相手」とだけ表示されます。</li>
+  </ul>
+  <p>これらの情報は、ルームの作成・検索・接続と試合の進行のためにのみ使用します。当社は広告に利用せず、別途保存することもありません。</p>
 
   <h2>2. 端末内にのみ保存される情報</h2>
   <p>本アプリはゲームの進行のため、次の情報を<strong>お使いの端末内にのみ</strong>保存します。これらの情報が当社や第三者に送信されることはありません。</p>
@@ -113,24 +138,26 @@
     <li>試合記録：モード別の戦績、最高連続得点など</li>
     <li>再開用の進行中の試合状態</li>
   </ul>
-  <p>本アプリを削除するか、Androidの設定でアプリのデータを消去すると、これらの情報はすべて削除されます。</p>
+  <p>オンライン対戦の結果は試合記録に反映されません。本アプリを削除するか、Androidの設定でアプリのデータを消去すると、これらの情報はすべて削除されます。</p>
 
   <h2>3. インターネット接続と第三者提供</h2>
-  <p>本アプリはインターネット権限を使用しないオフラインアプリです。広告、分析ツール、決済機能はなく、いかなる情報も第三者に提供・販売しません。</p>
+  <p>本アプリはオンライン対戦を使うときにのみインターネットに接続します。オフラインのモードはインターネットなしで動作します。オンライン対戦では、サービス提供者であるUnity Technologies（Unity Gaming ServicesのAuthentication、Relay、Multiplayer）が上記1の情報を処理します。Unityの案内によると、サービス運営のためにこの情報を最大30日間保持する場合があります。詳しくは<a href="https://unity.com/legal/privacy-policy">Unityのプライバシーポリシー</a>をご覧ください。</p>
+  <p>本アプリに広告や決済機能はなく、当社はお客様の情報を販売したり、広告目的で第三者に提供したりしません。</p>
 
   <h2>4. アプリの権限</h2>
   <ul>
     <li>振動（VIBRATE）：ファウル時に振動でお知らせするために使用します。初期設定はオフで、アプリの設定でオン・オフを切り替えられます。</li>
+    <li>インターネット（INTERNET）、ネットワーク状態（ACCESS_NETWORK_STATE）：オンライン対戦で相手の端末と接続するために使用します。</li>
   </ul>
 
   <h2>5. 子どもの個人情報</h2>
-  <p>本アプリはどなたの個人情報も収集しないため、子どもの個人情報も収集しません。</p>
+  <p>本アプリは13歳未満のお子様を対象としておらず、お子様の個人情報を意図的に収集することはありません。13歳未満のお子様がオンライン機能を利用したことを知った場合は、関連する情報の削除をUnityに依頼します。</p>
 
   <h2>6. ポリシーの変更</h2>
   <p>本ポリシーを変更する場合は、変更内容と施行日をこのページに掲載します。</p>
 
   <h2>7. お問い合わせ</h2>
-  <p>プライバシーに関するお問い合わせ：pnk soft · <a href="mailto:pnksoft26@gmail.com">pnksoft26@gmail.com</a></p>
+  <p>プライバシーに関するお問い合わせ、およびオンライン対戦で処理された情報の開示・削除のご依頼：pnk soft · <a href="mailto:pnksoft26@gmail.com">pnksoft26@gmail.com</a>。ご依頼を確認のうえ、Unityへの削除依頼など必要な対応を行います。</p>
 </section>
 </main>
 </body>
